@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: gainsboro;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* body style */
+
+main {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px 10px 90px 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* input group style */
+
+.input-group {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.input-group label {
+    margin-bottom: 2px;
+}
+
+.input-group input {
+    margin-bottom: 10px;
+    width: 100%;
+    max-width: 200px;
+}
+
+.label-input {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+
+
+
+/* output style */
+
+.output {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: left;
+    margin-top: 20px;
+    font-size: 3rem;
+    font-weight: bolder;
+    color: #333;
+
+}

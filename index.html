@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Frontend Mentor | Age calculator app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="input-group">
+
+      <div class="label-input">
+        <label for="day">Day</label>
+        <input type="text" id="day" name="day" placeholder="DD" maxlength="2" />
+      </div>
+      <div class="label-input">
+        <label for="day">month</label>
+        <input type="text" id="month" name="day" placeholder="DD" maxlength="2" />
+      </div>
+      <div class="label-input">
+        <label for="day">year</label>
+        <input type="text" id="year" name="day" placeholder="DD" maxlength="2" />
+      </div> 
+
+    </div>
+    <div class="mid">
+      <hr>
+      <button><img src="assets/images/icon-arrow.svg" alt="icon-arrow"></button>
+    </div>
+    
+    <div class="output">
+      <p><span id="years">--</span> years</p>
+      <p><span id="months">--</span> months</p>
+      <p><span id="days">--</span> days</p>
+    </div>
+  </main>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+</body>
+</html>
