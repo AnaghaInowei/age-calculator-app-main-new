@@ -50,7 +50,44 @@ main {
     gap: 4px;
 }
 
+.mid {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 24px 0;
+}
 
+.mid hr {
+    flex: 1;
+    border: none;
+    border-top: 2px solid #ccc;
+    height: 0;
+    margin: 0;
+}
+
+.mid button {
+    margin: 0 0 0 16px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+button {
+    background-color: hsl(259, 100%, 65%);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
 
 
 /* output style */
